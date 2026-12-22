@@ -9,5 +9,6 @@ The English pages sit in the app folder. Every other language has its own subfol
 | App | Languages | Support | Privacy |
 |---|---|---|---|
 | Ladon | en, nl, de, fr, es, pt, ja | https://mariusvandam.github.io/apps/ladon/support.html | https://mariusvandam.github.io/apps/ladon/privacy.html |
+| Herakles | en, nl | https://mariusvandam.github.io/apps/herakles/support.html | https://mariusvandam.github.io/apps/herakles/privacy.html |
 
 Other languages: replace `ladon/` with `ladon/nl/`, `ladon/de/` and so on.
